@@ -1,0 +1,29 @@
+{
+  "Name": "MOBILE EEG RECORDINGS OF MUSICAL (JAZZ) IMPROVISATION",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Mauricio A Ramírez-Moreno",
+    "Jesus G Cruz-Garza",
+    "Andrew Paek",
+    "Akanksha Acharya",
+    "Jose L Contreras-Vidal",
+    "Justin Brantley",
+    "Anastasiya Evgenevna Kopteva"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/osf.io/twevm",
+      "URL": "https://osf.io/twevm/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/twevm/"
+  ],
+  "EthicsApprovals": [
+    "The experimental methods were approved by the Institutional Review Board of the University of Houston, and are in accordance with the Declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
