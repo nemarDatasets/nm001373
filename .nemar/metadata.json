@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mauricio A Ramírez-Moreno": {},
+    "Jesus G Cruz-Garza": {
+      "orcid": "0000-0002-8440-6416"
+    },
+    "Andrew Paek": {
+      "orcid": "0000-0001-5467-9280"
+    },
+    "Akanksha Acharya": {},
+    "Jose L Contreras-Vidal": {
+      "orcid": "0000-0002-6499-1208"
+    },
+    "Justin Brantley": {
+      "orcid": "0000-0001-8854-6398"
+    },
+    "Anastasiya Evgenevna Kopteva": {
+      "orcid": "0000-0002-3515-9180"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/twevm",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001373",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001373",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "MOBILE EEG RECORDINGS OF MUSICAL (JAZZ) IMPROVISATION",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.29 GB (13 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Mobile EEG recordings from three professional male jazz musicians performing collaborative, improvised music in front of a live audience. Each musician was recorded with 64 electrodes (4 of them EOG) across three 15-minute trials, with musicians joining the improvisation at staggered times in a different order each trial. The dataset supports hyperscanning research on social interaction, anticipation, collaboration and brain-to-brain communication in ecologically valid settings.",
+  "methods_description": "Hyperscanning with mobile EEG (64 channels per musician, including 4 EOG) at 1000 Hz during three 15-minute live jazz improvisation trials. One musician began, a second joined after five minutes, and the third joined after another five minutes, with the joining order varying by trial. Impedances were measured before and after the performance, and sound and video were recorded with annotations for synchronization.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "music improvisation"
+    },
+    {
+      "term": "jazz"
+    },
+    {
+      "term": "mobile brain-body imaging"
+    },
+    {
+      "term": "social interaction"
+    }
+  ],
+  "source_hash": "cf88ffc72ee7dc41f5234221fcd1b1838781bbe57d0d3ed2a243dd55c5fa5f42"
+}
