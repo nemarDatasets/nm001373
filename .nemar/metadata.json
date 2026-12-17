@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "MOBILE EEG RECORDINGS OF MUSICAL (JAZZ) IMPROVISATION",
+  "description": "Mobile EEG hyperscanning recordings from three professional male jazz musicians performing collaborative, improvised music in front of a live audience. Each of three 15-minute trials staged a staggered entry of the musicians, with a different order in each trial. The BIDS release contains 64-channel EEG (including four EOG channels) sampled at 1000 Hz, supporting study of social interaction and brain-to-brain dynamics in ecologically valid settings.",
+  "methods_description": "64-channel EEG (four channels are EOG) was recorded simultaneously from three musicians during three 15-minute improvised jazz performances. One musician began, a second joined after five minutes, and the third joined after another five minutes. Impedance values, sound and video recordings, and synchronization annotations were also collected upstream.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Mauricio A Ramírez-Moreno": {},
     "Jesus G Cruz-Garza": {
@@ -20,44 +25,6 @@
       "orcid": "0000-0002-3515-9180"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.17605/osf.io/twevm",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001373",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001373",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "MOBILE EEG RECORDINGS OF MUSICAL (JAZZ) IMPROVISATION",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "4.29 GB (13 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Mobile EEG recordings from three professional male jazz musicians performing collaborative, improvised music in front of a live audience. Each musician was recorded with 64 electrodes (4 of them EOG) across three 15-minute trials, with musicians joining the improvisation at staggered times in a different order each trial. The dataset supports hyperscanning research on social interaction, anticipation, collaboration and brain-to-brain communication in ecologically valid settings.",
-  "methods_description": "Hyperscanning with mobile EEG (64 channels per musician, including 4 EOG) at 1000 Hz during three 15-minute live jazz improvisation trials. One musician began, a second joined after five minutes, and the third joined after another five minutes, with the joining order varying by trial. Impedances were measured before and after the performance, and sound and video were recorded with annotations for synchronization.",
   "keywords": [
     {
       "term": "EEG"
@@ -78,5 +45,40 @@
       "term": "social interaction"
     }
   ],
-  "source_hash": "cf88ffc72ee7dc41f5234221fcd1b1838781bbe57d0d3ed2a243dd55c5fa5f42"
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/twevm",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001373",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001373",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "4.29 GB (13 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "5db9c4ee0155327d3c1dd299f8e7df56c6b1e0320048ebd079bd992d8da01429"
 }
