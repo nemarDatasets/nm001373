@@ -1,3 +1,6 @@
+1.0.2 2026-12-17
+  - Generated derivatives/neuralreport/ via neural_report_qc.
+
 1.0.1 2026-12-09
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
