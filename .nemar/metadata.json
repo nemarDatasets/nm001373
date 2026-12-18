@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOBILE EEG RECORDINGS OF MUSICAL (JAZZ) IMPROVISATION",
-  "description": "Mobile EEG hyperscanning recordings from three professional male jazz musicians performing collaborative, improvised music in front of a live audience. Each of three 15-minute trials staged a staggered entry of the musicians, with a different order in each trial. The BIDS release contains 64-channel EEG (including four EOG channels) sampled at 1000 Hz, supporting study of social interaction and brain-to-brain dynamics in ecologically valid settings.",
-  "methods_description": "64-channel EEG (four channels are EOG) was recorded simultaneously from three musicians during three 15-minute improvised jazz performances. One musician began, a second joined after five minutes, and the third joined after another five minutes. Impedance values, sound and video recordings, and synchronization annotations were also collected upstream.",
+  "description": "Mobile EEG recordings from three male professional musicians performing collaborative, improvised jazz in front of a live audience. Each musician took part in three 15-minute trials in which the players entered one after another, in a different order in each trial. The hyperscanning-style recordings (64 electrodes per musician, including four EOG channels) support the study of shared cognition, anticipation and brain-to-brain communication during ecologically valid musical interaction.",
+  "methods_description": "EEG was recorded from 64 electrodes per musician (four of them EOG) at 1000 Hz during three 15-minute live jazz improvisation trials. In each trial one musician played alone for five minutes, a second joined, and after another five minutes the third joined. The upstream record also holds impedance values from before and after the performance, plus sound and video recordings and annotations for synchronizing them with the EEG.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,15 @@
       "term": "EEG"
     },
     {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "jazz improvisation"
+    },
+    {
       "term": "hyperscanning"
-    },
-    {
-      "term": "music improvisation"
-    },
-    {
-      "term": "jazz"
     },
     {
       "term": "mobile brain-body imaging"
@@ -80,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5db9c4ee0155327d3c1dd299f8e7df56c6b1e0320048ebd079bd992d8da01429"
+  "source_hash": "3fb31b9716e024114cacf8e89546036a5515c6e25d12112eafe8cedfe7c1ea70"
 }
